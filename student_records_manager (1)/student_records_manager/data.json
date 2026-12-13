@@ -1,0 +1,12 @@
+{
+    "students": [
+        {
+            "id": "23",
+            "name": "vikash",
+            "email": "vikash4@gmail.com",
+            "phone": "93360522984",
+            "enrolled_courses": []
+        }
+    ],
+    "courses": []
+}
